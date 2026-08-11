@@ -204,8 +204,7 @@ Interactive dashboards using Power BI or Plotly
 <img width="589" height="455" alt="image" src="https://github.com/user-attachments/assets/0934e82f-0db7-48c9-9127-85c72aefc1c0" />
 <img width="589" height="455" alt="image" src="https://github.com/user-attachments/assets/973f48f4-4963-41e3-bef0-e6444ec5ecea" />
 <img width="632" height="540" alt="image" src="https://github.com/user-attachments/assets/9e19c124-e6d1-4e14-b88d-eb508c36fbcf" />
-## 
-Data Visualization
+## Data Visualization
 This project uses data visualization to convert the raw sales data into easy-to-understand graphs. Each graph focuses on a different aspect of the business, such as sales performance, profitability, and relationships between numerical variables.
 ---
 ## 1. Sales by Category
