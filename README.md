@@ -2,7 +2,7 @@
 
 ## SuperStore Sales Data Analysis
 ## Project Overview
-** This project performs Exploratory Data Analysis (EDA) on a SuperStore sales dataset using Python.
+ This project performs Exploratory Data Analysis (EDA) on a SuperStore sales dataset using Python.
 The analysis focuses on understanding sales performance, customer segments, product categories, profitability, inventory levels, payment methods, delivery status, and delivery time.
 The project is implemented using a Google Colab / Jupyter Notebook and uses Python data analysis and visualization libraries.
 ---
@@ -241,7 +241,6 @@ Stock Left
 Reorder Quantity
 Sales
 Delivery Days
-
 The heatmap shows whether two variables have a positive, negative, or weak relationship.
 Some important relationships found in the dataset are:
 Sales Amount and Cost Price have a very strong positive relationship.
