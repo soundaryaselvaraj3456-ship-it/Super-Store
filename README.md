@@ -1,4 +1,4 @@
-## WEEK 2
+##      WEEK 2
 
 ## SuperStore Sales Data Analysis
 ## Project Overview
